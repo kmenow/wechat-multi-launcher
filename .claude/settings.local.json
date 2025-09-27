@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(tasklist)",
+      "Bash(git clone:*)",
+      "Bash(dir)",
+      "Bash(find:*)",
+      "Bash(rg:*)",
+      "Bash(cargo clean:*)",
+      "Bash(cargo check)",
+      "WebSearch",
+      "mcp__context7__resolve-library-id",
+      "Bash(npm run dev:*)",
+      "Bash(taskkill:*)",
+      "Bash(powershell:*)",
+      "Bash(cargo tauri:*)",
+      "Bash(npm run tauri:*)",
+      "Bash(tasklist:*)",
+      "Bash(wmic:*)",
+      "Bash(Get-Process -Id 45628)",
+      "Bash(Stop-Process -Force)",
+      "Bash(fuser:*)",
+      "Bash(npm run build)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ]
+    }
+  },
+  "apiKey": "ctx7sk-faa10ce3-57f0-4bf7-8326-ad686bba1ec4"
+}

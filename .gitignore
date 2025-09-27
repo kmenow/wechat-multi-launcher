@@ -1,0 +1,74 @@
+# Node & JavaScript
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Build output / tooling
+dist/
+build/
+out/
+coverage/
+reports/
+.vite/
+.vite-inspect/
+
+# Tauri & Rust artifacts
+target/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/cache/
+src-tauri/.tauri-build/
+*.dSYM/
+*.pdb
+
+# Runtime cache & temp files
+cache/
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Editor / IDE metadata
+.vscode/
+.idea/
+.fleet/
+*.iml
+*.iws
+*.ipr
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Local image exports
+img*.png
+
+# AI / ML model outputs
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.pb
+*.tflite
+*.gguf
+*.ggml
+ai-outputs/
